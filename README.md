@@ -84,7 +84,7 @@ tick_rate_ms = 250
 
 ## Data Sources
 
-Market data is provided by [Ticker Estate](https://www.ticker.app) — covering LSE Main Market and AIM-listed securities, including:
+Market data is provided by [Ticker](https://www.ticker.app) — covering LSE Main Market and AIM-listed securities, including:
 
 - Real-time prices and price changes
 - Commodity and currency rates
@@ -99,5 +99,5 @@ Market data is provided by [Ticker Estate](https://www.ticker.app) — covering 
 
 ## Links
 
-- [Ticker Estate](https://www.ticker.app) — Web platform
+- [Ticker](https://www.ticker.app) — Web platform
 - [Releases](https://github.com/tickerfinance/ticker-tui/releases) — All downloads
