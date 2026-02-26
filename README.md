@@ -19,26 +19,26 @@ A fast terminal interface for UK stock market data, built with Rust.
 ### macOS / Linux
 
 ```sh
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/tickerfinance/ticker/releases/latest/download/ticker-tui-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/tickerfinance/ticker-tui/releases/latest/download/ticker-tui-installer.sh | sh
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-powershell -ExecutionPolicy ByPass -c "irm https://github.com/tickerfinance/ticker/releases/latest/download/ticker-tui-installer.ps1 | iex"
+powershell -ExecutionPolicy ByPass -c "irm https://github.com/tickerfinance/ticker-tui/releases/latest/download/ticker-tui-installer.ps1 | iex"
 ```
 
 ### Manual download
 
-Pre-built binaries for all platforms are available on the [Releases](https://github.com/tickerfinance/ticker/releases) page.
+Pre-built binaries for all platforms are available on the [Releases](https://github.com/tickerfinance/ticker-tui/releases) page.
 
 | Platform | Architecture | Download |
 |----------|-------------|----------|
-| macOS | Apple Silicon (arm64) | [ticker-tui-aarch64-apple-darwin.tar.xz](https://github.com/tickerfinance/ticker/releases/latest) |
-| macOS | Intel (x86_64) | [ticker-tui-x86_64-apple-darwin.tar.xz](https://github.com/tickerfinance/ticker/releases/latest) |
-| Linux | x86_64 | [ticker-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/tickerfinance/ticker/releases/latest) |
-| Linux | arm64 | [ticker-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/tickerfinance/ticker/releases/latest) |
-| Windows | x86_64 | [ticker-tui-x86_64-pc-windows-msvc.zip](https://github.com/tickerfinance/ticker/releases/latest) |
+| macOS | Apple Silicon (arm64) | [ticker-tui-aarch64-apple-darwin.tar.xz](https://github.com/tickerfinance/ticker-tui/releases/latest) |
+| macOS | Intel (x86_64) | [ticker-tui-x86_64-apple-darwin.tar.xz](https://github.com/tickerfinance/ticker-tui/releases/latest) |
+| Linux | x86_64 | [ticker-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/tickerfinance/ticker-tui/releases/latest) |
+| Linux | arm64 | [ticker-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/tickerfinance/ticker-tui/releases/latest) |
+| Windows | x86_64 | [ticker-tui-x86_64-pc-windows-msvc.zip](https://github.com/tickerfinance/ticker-tui/releases/latest) |
 
 ## Usage
 
@@ -100,4 +100,4 @@ Market data is provided by [Ticker Estate](https://www.ticker.app) — covering 
 ## Links
 
 - [Ticker Estate](https://www.ticker.app) — Web platform
-- [Releases](https://github.com/tickerfinance/ticker/releases) — All downloads
+- [Releases](https://github.com/tickerfinance/ticker-tui/releases) — All downloads
