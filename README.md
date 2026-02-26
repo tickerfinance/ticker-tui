@@ -67,21 +67,6 @@ ticker-tui
 
 Press `a` to sign in via [ticker.app](https://www.ticker.app). This opens your browser for authentication and syncs your watchlists to the terminal.
 
-## Configuration
-
-Config file: `~/.config/ticker-tui/config.toml`
-
-```toml
-# API base URL (default: https://www.ticker.app)
-api_base_url = "https://www.ticker.app"
-
-# Data refresh interval in seconds (default: 60)
-market_refresh_secs = 60
-
-# UI tick rate in milliseconds (default: 250)
-tick_rate_ms = 250
-```
-
 ## Data Sources
 
 Market data is provided by [Ticker](https://www.ticker.app) — covering LSE Main Market and AIM-listed securities, including:
