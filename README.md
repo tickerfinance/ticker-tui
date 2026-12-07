@@ -1,18 +1,11 @@
 # Ticker TUI
 
-A fast terminal interface for UK stock market data, built with Rust.
+ticker.app in your terminal: UK regulatory announcements, company pages, director dealings,
+buybacks, dividends, short positions, investment trusts, signals, macro data and your
+watchlists.
 
 ![License](https://img.shields.io/badge/license-proprietary-blue)
 ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-brightgreen)
-
-## Features
-
-- **Live market data** — FTSE ticker bar, commodities, and currencies updated every 60 seconds
-- **Company search** — Fuzzy search across ~2,000 LSE-listed companies
-- **Company detail** — Overview, price chart, RNS announcements, and trades per company
-- **RNS feed** — Latest regulatory announcements with one-key open in browser via [ticker.app](https://www.ticker.app)
-- **Watchlists** — Sign in to sync your watchlists from ticker.app
-- **Keyboard-driven** — Vim-style navigation throughout (j/k, g/G, h/l, /, etc.)
 
 ## Installation
 
@@ -43,38 +36,74 @@ Pre-built binaries for all platforms are available on the [Releases](https://git
 ## Usage
 
 ```sh
-ticker-tui
+ticker-tui            # Home
+ticker-tui NXT        # a company
+ticker-tui news       # any section: squawk, dealings, buybacks, trusts, macro, signals…
+ticker-tui https://www.ticker.app/lse/NXT/financials   # a ticker.app link
 ```
 
-### Keybindings
+## What's in it
 
-| Key | Action |
-|-----|--------|
-| `j` / `k` | Navigate up/down |
-| `g` / `G` | Jump to top/bottom |
-| `h` / `l` | Switch tabs |
-| `Tab` | Cycle panels |
-| `/` | Search companies |
-| `o` / `Enter` | Open RNS in browser |
-| `w` | Watchlist |
-| `d` | Dashboard |
-| `a` | Sign in |
-| `r` | Refresh data |
-| `?` | Help |
-| `q` | Quit |
+**Today**
+- **Home:** your watchlist, the market strip, UK economy figures, the latest
+  announcements and squawk.
+- **News:** latest, everything, or just your watchlist. Each announcement opens in a
+  reader with Ticker's summary.
+- **Squawk:** profit warnings, regulators and outages as they land.
+- **Signals:** filter by market.
 
-### Authentication
+**Companies:** overview, chart (1W to 5Y), news, financials, dividends, director dealings,
+buybacks, major holders, short positions and trades.
 
-Press `a` to sign in via [ticker.app](https://www.ticker.app). This opens your browser for authentication and syncs your watchlists to the terminal.
+**UK market:** director dealings, buybacks, dividends, short positions, fundraisings,
+takeovers (offer periods and PUSU deadlines), delistings, and investment trusts (the day's
+news, discounts, buybacks, dealings and dividends).
 
-## Data Sources
+**World:** macro by economy, with charts for each series, plus commodities and currencies.
 
-Market data is provided by [Ticker](https://www.ticker.app) — covering LSE Main Market and AIM-listed securities, including:
+**You**
+- **Watchlists:** the same lists as the website and app. `w` adds or removes a company
+  anywhere.
+- **Ask Ticker:** questions answered from Ticker's data, with your history. Needs a
+  free account.
 
-- Real-time prices and price changes
-- Commodity and currency rates
-- RNS regulatory announcements
-- Director dealings, dividends, and buybacks
+Signing in is free. It adds watchlists, Ask Ticker, older announcements and the full
+squawk, signals and financials.
+
+## Keys
+
+| Key | |
+|---|---|
+| `/` or `Ctrl-K` | search companies, sections and commands |
+| `Space` then a letter | go to a section (`n` news, `d` dealings, `u` trusts…) |
+| `Enter` | open the highlighted row |
+| `Esc` or `q` | back (`q` on Home quits) |
+| `j` `k` `↑` `↓` | move; `g` `G` top and bottom; `PgUp` `PgDn` |
+| `Tab`, `1`–`9` | switch tabs or panels |
+| `f` | filter the list |
+| `s` / `S` | sort / reverse |
+| `[` `]` | previous and next page |
+| `o` | open on ticker.app |
+| `c` | the company behind a row |
+| `w` | watch or unwatch the company |
+| `a` | ask Ticker about it |
+| `r` | refresh |
+| `L` | sign in (sign out from Account: `Space` `p`, then `X`) |
+| `T` | light or dark |
+| `\` | show or hide the section list |
+| `?` | every key for the screen you're on |
+
+## Options
+
+```
+--theme <auto|dark|light>
+--no-mouse      leave the mouse to the terminal (for selecting text)
+--sign-out      forget the saved session
+```
+
+Settings live in `config.toml` in your config folder. The Account screen (`p`) shows where.
+
+Data from ticker.app. Prices may be delayed. Nothing here is investment advice.
 
 ## Requirements
 
@@ -84,5 +113,5 @@ Market data is provided by [Ticker](https://www.ticker.app) — covering LSE Mai
 
 ## Links
 
-- [Ticker](https://www.ticker.app) — Web platform
-- [Releases](https://github.com/tickerfinance/ticker-tui/releases) — All downloads
+- [Ticker](https://www.ticker.app)
+- [Releases](https://github.com/tickerfinance/ticker-tui/releases)
